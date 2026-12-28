@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="ku">
+<head>
+    <meta charset="UTF-8">
+    <title>بۆ تۆ</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #ffe6e6, #e6f2ff);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            margin: 0;
+            flex-direction: column;
+            color: #333;
+        }
+
+        .container {
+            background: #ffffff;
+            padding: 40px;
+            border-radius: 20px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+            max-width: 500px;
+            text-align: center;
+        }
+
+        p {
+            font-size: 1.2rem;
+            line-height: 1.8;
+            color: #555;
+            margin-bottom: 30px;
+        }
+
+        .gift-btn {
+            background: none;
+            border: none;
+            font-size: 5rem;
+            cursor: pointer;
+            transition: transform 0.3s ease;
+        }
+
+        .gift-btn:hover {
+            transform: scale(1.1);
+        }
+
+        .label {
+            margin-top: 10px;
+            font-size: 0.9rem;
+            color: #777;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <p>راز، ڕاستییەکەی دڵم بەوە تەنگە بەینمان وا بووه. هیچ مەبەستێکی خراپم نەبووه، بەڵام ئەگەر بە قسەیەک یان بێدەنگییەک دڵم ڕەنجاندبیت، لە دڵەوە داوای لێبوردن دەکەم. هاوڕێیەتیی تۆ لام زۆر گرنگە؛ دەزانم هەڵەم کرد و مافی خۆتە دڵگران بیت. پاساو ناهێنمەوە، تەنها دەمەوێت بڵێم بە ڕاستی پەشیمانم.</p>
+        
+        <button class="gift-btn" onclick="playAudio()">🎁</button>
+        <div class="label">پەنجە بنێ بە دیارییەکەدا</div>
+    </div>
+
+    <audio id="myAudio" src="sound.m4a"></audio>
+
+    <script>
+        function playAudio() {
+            var audio = document.getElementById("myAudio");
+            audio.play();
+        }
+    </script>
+</body>
+</html>
